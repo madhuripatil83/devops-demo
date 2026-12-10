@@ -1,0 +1,26 @@
+delete commands
+
+dw
+d2w
+d$
+undo :u
+redo ctrl+r
+
+
+search commands
+
+:/keys
+:n - next
+:N - previous
+
+replace
+
+:s/keys/locks
+
+2w
+
+
+SCM 
+
+
+git - working area, staging area ,local repo -> remote repo(GitHub)
